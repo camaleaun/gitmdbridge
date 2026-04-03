@@ -1,0 +1,276 @@
+#TB_window.plugin-details-modal,
+#TB_window {
+	max-width: 90vw;
+}
+
+#gitmdbridge-connect-modal {
+	padding: 0;
+}
+
+.gitmdbridge-modal-inner {
+	padding: 20px;
+	position: relative;
+}
+
+.gitmdbridge-blockui {
+	position: absolute;
+	inset: 0;
+	background: rgba(255, 255, 255, 0.7);
+	backdrop-filter: blur(1px);
+	z-index: 20;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.gitmdbridge-blockui .spinner {
+	float: none;
+	margin: 0;
+}
+
+.gitmdbridge-modal-inner h2 {
+	margin: 0 0 8px;
+}
+
+.gitmdbridge-provider-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(80px, 1fr));
+	gap: 12px;
+	margin: 12px 0;
+}
+
+.gitmdbridge-provider {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	padding: 14px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.gitmdbridge-provider .gitmdbridge-logo {
+	width: 34px;
+	height: 34px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.gitmdbridge-provider .gitmdbridge-logo img {
+	width: 34px;
+	height: 34px;
+	display: block;
+}
+
+.gitmdbridge-provider.is-faded {
+	filter: grayscale(100%);
+	opacity: 0.55;
+}
+
+.gitmdbridge-provider.is-selected {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	opacity: 1;
+	filter: none;
+}
+
+.gitmdbridge-auth-panel {
+	padding: 14px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.gitmdbridge-auth-topbar {
+	display: flex;
+	justify-content: flex-end;
+	margin-bottom: 10px;
+}
+
+.gitmdbridge-link-toggle {
+	font-size: 12px;
+	text-decoration: none;
+}
+
+.gitmdbridge-link-toggle:hover,
+.gitmdbridge-link-toggle:focus {
+	text-decoration: underline;
+}
+
+.gitmdbridge-status-text {
+	margin: 8px 0 0;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.gitmdbridge-status-text.is-success {
+	color: #008a20;
+}
+
+.gitmdbridge-status-text.is-error {
+	color: #b32d2e;
+}
+
+.gitmdbridge-oauth-actions {
+	margin-bottom: 12px;
+}
+
+.gitmdbridge-token-actions {
+	margin-bottom: 12px;
+}
+
+.gitmdbridge-token-actions label {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-bottom: 8px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.gitmdbridge-token-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.gitmdbridge-token-actions.is-token-connected .gitmdbridge-token-row {
+	justify-content: flex-start;
+}
+
+.gitmdbridge-token-actions.is-token-connected .gitmdbridge-token-row > span {
+	display: none;
+}
+
+#gitmdbridge-token-disconnect {
+	color: #b32d2e;
+}
+
+.gitmdbridge-token-actions input {
+	height: 34px;
+}
+
+#gitmdbridge-connect-modal .components-base-control__help {
+	margin: 0;
+}
+
+.gitmdbridge-token-help {
+	margin: 0;
+}
+
+.gitmdbridge-token-actions input[readonly],
+.gitmdbridge-token-actions input:disabled {
+	background: #f0f0f1;
+	color: #50575e;
+	cursor: not-allowed;
+}
+
+.is-hidden {
+	display: none !important;
+}
+
+.gitmdbridge-repo-fields {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(120px, 1fr));
+	gap: 10px;
+}
+
+.gitmdbridge-repo-fields label {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.gitmdbridge-repo-fields input {
+	height: 34px;
+}
+
+.gitmdbridge-repo-fields select {
+	height: 34px;
+	max-width: 100%;
+}
+
+.gitmdbridge-discovery {
+	margin-top: 14px;
+	padding-top: 12px;
+	border-top: 1px solid #dcdcde;
+}
+
+.gitmdbridge-languages-header {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 8px;
+	font-size: 12px;
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.gitmdbridge-optional-help {
+	margin: 0 0 8px;
+	font-size: 12px;
+	color: #646970;
+}
+
+.gitmdbridge-discovery-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 10px;
+}
+
+.gitmdbridge-discovery-grid label {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.gitmdbridge-discovery-grid input {
+	height: 34px;
+}
+
+.gitmdbridge-language-options {
+	margin-top: 10px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+#gitmdbridge-loading {
+	margin-bottom: 10px;
+}
+
+.gitmdbridge-lang-item {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 12px;
+}
+
+.gitmdbridge-actions {
+	display: flex;
+	gap: 8px;
+	justify-content: flex-end;
+	align-items: center;
+	margin-top: 14px;
+}
+
+#gitmdbridge-save-status {
+	margin-right: auto;
+}
+
+@media (max-width: 860px) {
+	.gitmdbridge-provider-grid,
+	.gitmdbridge-repo-fields,
+	.gitmdbridge-discovery-grid {
+		grid-template-columns: 1fr;
+	}
+}
